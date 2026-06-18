@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puja Gurung — CET138 ePortfolio | Full Stack Development</title>
+  <link rel="stylesheet" href="./CSS/index.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="nav-tag">&lt;</span>Puja Gurung<span class="nav-tag">/&gt;</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#fullstack">Full Stack</a></li>
+      <li><a href="#html">HTML</a></li>
+      <li><a href="#css">CSS</a></li>
+      <li><a href="#bootstrap">Bootstrap</a></li>
+      <li><a href="#javascript">JavaScript</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">CET138 — Full Stack Development</p>
+      <h1 class="hero-title">
+        Building the<br />
+        <span class="hero-accent">Full Stack.</span>
+      </h1>
+      <p class="hero-sub">
+        A portfolio by Puja Gurung demonstrating understanding of web technologies — from markup and styling to interactive scripting and responsive frameworks.
+      </p>
+      <a href="#about" class="btn-primary">Meet the Developer</a>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="code-block">
+        <div class="code-line"><span class="kw">const</span> <span class="fn">portfolio</span> = {</div>
+        <div class="code-line indent"><span class="str">html</span>: <span class="val">"structure"</span>,</div>
+        <div class="code-line indent"><span class="str">css</span>: <span class="val">"style"</span>,</div>
+        <div class="code-line indent"><span class="str">bootstrap</span>: <span class="val">"responsive"</span>,</div>
+        <div class="code-line indent"><span class="str">javascript</span>: <span class="val">"interactive"</span></div>
+        <div class="code-line">};</div>
+        <div class="code-line blink-line"><span class="kw">export default</span> <span class="fn">portfolio</span>;<span class="cursor">|</span></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== SECTION 00: ABOUT / PROFILE ===== -->
+  <section class="section profile-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Section 00</span>
+        <h2>Meet the Developer</h2>
+      </div>
+
+      <div class="profile-grid">
+        <div class="profile-card-visual">
+          <!-- Swap this div for <img src="your-photo.jpg" alt="Puja Gurung" class="profile-avatar"> once you have a photo -->
+          <div class="profile-avatar" aria-hidden="true"><span>PG</span></div>
+          <p class="profile-name">Puja Gurung</p>
+          <p class="profile-title">CET138 Student</p>
+        </div>
+
+        <div class="profile-details">
+          <div class="code-block profile-code-block">
+            <div class="code-line"><span class="kw">const</span> <span class="fn">developer</span> = {</div>
+            <div class="code-line indent"><span class="str">name</span>: <span class="val">"Puja Gurung"</span>,</div>
+            <div class="code-line indent"><span class="str">role</span>: <span class="val" id="typedRole">"Full Stack Developer"</span><span class="cursor">|</span>,</div>
+            <div class="code-line indent"><span class="str">course</span>: <span class="val">"CET138"</span>,</div>
+            <div class="code-line indent"><span class="str">learning</span>: [<span class="val">"HTML"</span>, <span class="val">"CSS"</span>, <span class="val">"Bootstrap"</span>, <span class="val">"JavaScript"</span>]</div>
+            <div class="code-line">};</div>
+          </div>
+
+          <p class="profile-bio">
+            I'm a developer-in-training who enjoys turning a blank page into something that actually works — and looks good doing it. This ePortfolio walks through what I've learned on CET138: the bones of a page with HTML, its look and feel with CSS, its responsiveness with Bootstrap, and the logic that makes it feel alive with JavaScript.
+          </p>
+
+          <ul class="tag-list">
+            <li>Responsive Design</li>
+            <li>Problem Solving</li>
+            <li>Clean Code</li>
+            <li>UI Curiosity</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 1: FULL STACK ===== -->
+  <section class="section" id="fullstack">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Section 01</span>
+        <h2>What is Full Stack Development?</h2>
+      </div>
+      <div class="card-grid">
+        <div class="card card--accent">
+          <h3>Front-End</h3>
+          <p>Everything the user sees and interacts with in a browser. Built using HTML for structure, CSS for presentation, and JavaScript for behaviour.</p>
+          <ul class="tag-list">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Frameworks</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Back-End</h3>
+          <p>Server-side logic, databases, and APIs. Handles data storage, authentication, and business rules behind the scenes.</p>
+          <ul class="tag-list">
+            <li>Node.js</li><li>Databases</li><li>REST APIs</li><li>Auth</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Full Stack</h3>
+          <p>A developer who works across both layers — designing interfaces, writing logic, and managing databases — delivering a complete application end-to-end.</p>
+          <ul class="tag-list">
+            <li>End-to-End</li><li>Architecture</li><li>Deployment</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stack-diagram">
+        <div class="stack-layer layer-client">
+          <span class="layer-label">Client (Browser)</span>
+          <div class="layer-techs">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="stack-arrow">↕</div>
+        <div class="stack-layer layer-server">
+          <span class="layer-label">Server</span>
+          <div class="layer-techs">
+            <span>Node.js</span><span>Express</span><span>APIs</span>
+          </div>
+        </div>
+        <div class="stack-arrow">↕</div>
+        <div class="stack-layer layer-db">
+          <span class="layer-label">Database</span>
+          <div class="layer-techs">
+            <span>SQL</span><span>MongoDB</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 2: HTML ===== -->
+  <section class="section section--dark" id="html">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Section 02</span>
+        <h2>HTML — Structure of the Web</h2>
+      </div>
+      <div class="two-col">
+        <div class="col-text">
+          <p>HTML (HyperText Markup Language) is the skeleton of every web page. It defines the meaning and structure of content using a system of elements and attributes.</p>
+          <h3>Key Concepts</h3>
+          <ul class="styled-list">
+            <li><strong>Semantic elements</strong> — <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code> improve accessibility and SEO.</li>
+            <li><strong>Forms</strong> — Collect user input with <code>&lt;input&gt;</code>, <code>&lt;select&gt;</code>, <code>&lt;textarea&gt;</code>.</li>
+            <li><strong>Links & media</strong> — Connect pages and embed images, audio, and video.</li>
+            <li><strong>Tables</strong> — Display structured data in rows and columns.</li>
+            <li><strong>Attributes</strong> — Provide extra information: <code>id</code>, <code>class</code>, <code>href</code>, <code>src</code>.</li>
+          </ul>
+        </div>
+        <div class="col-demo">
+          <div class="demo-box">
+            <p class="demo-label">Live HTML Example</p>
+            <div class="html-demo">
+              <h4>Sample Article</h4>
+              <p>This is a paragraph inside an <code>&lt;article&gt;</code> element, demonstrating semantic HTML structure.</p>
+              <figure>
+                <div class="placeholder-img">🖼 &lt;figure&gt; element</div>
+                <figcaption>A descriptive caption using <code>&lt;figcaption&gt;</code></figcaption>
+              </figure>
+              <nav class="demo-nav">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3: CSS ===== -->
+  <section class="section" id="css">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Section 03</span>
+        <h2>CSS — Styling the Web</h2>
+      </div>
+      <div class="two-col two-col--reverse">
+        <div class="col-demo">
+          <div class="css-demo-area">
+            <p class="demo-label">Interactive CSS Demo</p>
+            <div class="css-box-demo">
+              <div class="css-target" id="cssTarget">Hover &amp; click me!</div>
+            </div>
+            <div class="css-controls">
+              <button class="ctrl-btn" onclick="cycleColor()">Change Colour</button>
+              <button class="ctrl-btn" onclick="toggleRadius()">Toggle Radius</button>
+              <button class="ctrl-btn" onclick="toggleShadow()">Toggle Shadow</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-text">
+          <p>CSS (Cascading Style Sheets) controls how HTML elements look — their colours, layout, spacing, animation, and responsive behaviour.</p>
+          <h3>Core Concepts</h3>
+          <ul class="styled-list">
+            <li><strong>Selectors</strong> — Target elements by tag, class, ID, or relationship.</li>
+            <li><strong>Box Model</strong> — Every element has margin, border, padding, and content areas.</li>
+            <li><strong>Flexbox & Grid</strong> — Powerful layout systems for aligning and distributing space.</li>
+            <li><strong>Media Queries</strong> — Adapt designs to different screen sizes (responsive design).</li>
+            <li><strong>Custom Properties</strong> — Reusable CSS variables like <code>--color-primary</code>.</li>
+            <li><strong>Transitions & Animations</strong> — Smooth visual changes over time.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="box-model-diagram">
+        <p class="demo-label">The CSS Box Model</p>
+        <div class="bm-margin">
+          <span class="bm-label">Margin</span>
+          <div class="bm-border">
+            <span class="bm-label">Border</span>
+            <div class="bm-padding">
+              <span class="bm-label">Padding</span>
+              <div class="bm-content">Content</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4: BOOTSTRAP ===== -->
+  <section class="section section--dark" id="bootstrap">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Section 04</span>
+        <h2>Bootstrap — Responsive Framework</h2>
+      </div>
+      <p class="section-intro">Bootstrap is the world's most popular CSS framework. It provides a 12-column grid system, pre-built components, and responsive utilities that speed up development.</p>
+
+      <div class="bs-grid-demo">
+        <p class="demo-label">Bootstrap 12-Column Grid (simulated)</p>
+        <div class="bs-row">
+          <div class="bs-col-12"><span>col-12 (full width)</span></div>
+        </div>
+        <div class="bs-row">
+          <div class="bs-col-6"><span>col-6</span></div>
+          <div class="bs-col-6"><span>col-6</span></div>
+        </div>
+        <div class="bs-row">
+          <div class="bs-col-4"><span>col-4</span></div>
+          <div class="bs-col-4"><span>col-4</span></div>
+          <div class="bs-col-4"><span>col-4</span></div>
+        </div>
+        <div class="bs-row">
+          <div class="bs-col-3"><span>col-3</span></div>
+          <div class="bs-col-3"><span>col-3</span></div>
+          <div class="bs-col-3"><span>col-3</span></div>
+          <div class="bs-col-3"><span>col-3</span></div>
+        </div>
+      </div>
+
+      <div class="card-grid card-grid--2">
+        <div class="card">
+          <h3>Key Bootstrap Features</h3>
+          <ul class="styled-list">
+            <li>Responsive 12-column grid system</li>
+            <li>Prebuilt components — navbars, cards, modals, alerts</li>
+            <li>Utility classes — <code>d-flex</code>, <code>mt-3</code>, <code>text-center</code></li>
+            <li>JavaScript plugins — dropdowns, tooltips, carousels</li>
+            <li>Sass customisation via variables</li>
+          </ul>
+        </div>
+        <div class="card card--accent">
+          <h3>Bootstrap Components</h3>
+          <div class="bs-components-demo">
+            <div class="bs-alert">✅ Success alert — <strong>Well done!</strong></div>
+            <div class="bs-badge-row">
+              <span class="bs-badge bs-badge--primary">Primary</span>
+              <span class="bs-badge bs-badge--success">Success</span>
+              <span class="bs-badge bs-badge--danger">Danger</span>
+            </div>
+            <button class="bs-btn">Bootstrap Button</button>
+            <div class="bs-progress">
+              <div class="bs-progress-bar" style="width: 70%">70%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 5: JAVASCRIPT ===== -->
+  <section class="section" id="javascript">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Section 05</span>
+        <h2>JavaScript — Behaviour & Interactivity</h2>
+      </div>
+      <p class="section-intro">JavaScript makes web pages dynamic. It runs in the browser and can respond to user actions, update the DOM, fetch data, and much more.</p>
+
+      <div class="js-demos">
+
+        <div class="js-demo-card">
+          <h3>DOM Manipulation</h3>
+          <p>JavaScript can read and change HTML elements in real time using the Document Object Model.</p>
+          <div class="js-interactive">
+            <input type="text" id="domInput" placeholder="Type something..." />
+            <button onclick="updateDOM()">Update</button>
+            <p class="js-output" id="domOutput">Output appears here.</p>
+          </div>
+        </div>
+
+        <div class="js-demo-card">
+          <h3>Events</h3>
+          <p>Event listeners detect user actions — clicks, hovers, keypresses, form submissions — and run code in response.</p>
+          <div class="js-interactive">
+            <button id="eventBtn" onclick="handleEvent()">Click Me</button>
+            <p class="js-output" id="eventOutput">Waiting for event…</p>
+          </div>
+        </div>
+
+        <div class="js-demo-card">
+          <h3>Functions & Logic</h3>
+          <p>Functions group reusable logic. Combined with conditions and loops, they power everything from form validation to games.</p>
+          <div class="js-interactive">
+            <input type="number" id="numInput" placeholder="Enter a number" />
+            <button onclick="checkNumber()">Check</button>
+            <p class="js-output" id="numOutput">Result appears here.</p>
+          </div>
+        </div>
+
+        <div class="js-demo-card">
+          <h3>Fetch API (Async JS)</h3>
+          <p>The Fetch API lets JavaScript request data from servers without reloading the page, enabling dynamic web apps.</p>
+          <div class="js-interactive">
+            <button onclick="simulateFetch()">Simulate Fetch</button>
+            <p class="js-output" id="fetchOutput">Press the button to simulate a data fetch.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-brand"><span class="nav-tag">&lt;</span>Puja Gurung<span class="nav-tag">/&gt;</span></p>
+      <p class="footer-sub">CET138 Full Stack Development — Portfolio by Puja Gurung</p>
+      <p class="footer-copy">Built with HTML · CSS · Bootstrap · JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="./js/style.js"></script>
+</body>
+</html>
